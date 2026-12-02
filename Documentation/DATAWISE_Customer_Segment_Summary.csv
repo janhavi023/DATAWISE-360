@@ -1,0 +1,6 @@
+Customer_Segment,Total_Customers,Average_Recency,Average_Frequency,Average_Monetary,Total_Revenue
+At Risk,14986,395.51,1.0,140.88,2111300.53
+Champions,14871,89.71,1.09,150.77,2242067.33
+Loyal Customers,22472,335.29,1.08,143.5,3224690.5
+Potential Customers,18557,289.78,1.0,134.14,2489327.91
+Recent Customers,22472,90.8,1.0,140.36,3154111.84

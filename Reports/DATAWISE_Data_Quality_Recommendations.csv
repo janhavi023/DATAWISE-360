@@ -1,0 +1,10 @@
+Dataset,Data_Quality_Score,Issue_Priority,Recommendations
+geolocation,93.45529178743865,Low,Review duplicate records and remove only confirmed duplicates
+order_reviews,94.74842635998203,Low,Investigate missing values and apply suitable treatment
+products,99.79363297016782,Low,Investigate missing values and apply suitable treatment
+orders,99.84576281413099,Low,Investigate missing values and apply suitable treatment
+order_items,100.0,Low,Maintain regular data quality monitoring
+customers,100.0,Low,Maintain regular data quality monitoring
+order_payments,100.0,Low,Maintain regular data quality monitoring
+sellers,100.0,Low,Maintain regular data quality monitoring
+product_category_name_translation,100.0,Low,Maintain regular data quality monitoring

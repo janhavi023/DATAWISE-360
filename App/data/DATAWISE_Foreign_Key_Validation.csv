@@ -1,0 +1,7 @@
+Child_Table,Foreign_Key,Parent_Table,Orphan_Records,Validation_Status
+orders,customer_id,customers,0,PASS
+order_items,order_id,orders,0,PASS
+order_items,product_id,products,0,PASS
+order_items,seller_id,sellers,0,PASS
+order_payments,order_id,orders,0,PASS
+order_reviews,order_id,orders,0,PASS

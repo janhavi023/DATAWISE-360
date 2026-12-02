@@ -1,0 +1,10 @@
+Dataset,Total_Rows,Duplicate_Rows,Duplicate_Percentage
+customers,99441,0,0.0
+geolocation,1000163,261831,26.17883285024541
+orders,99441,0,0.0
+order_items,112650,0,0.0
+order_payments,103886,0,0.0
+order_reviews,99224,0,0.0
+products,32951,0,0.0
+sellers,3095,0,0.0
+product_category_name_translation,71,0,0.0

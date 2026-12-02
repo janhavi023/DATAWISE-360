@@ -1,0 +1,6 @@
+Validation_Type,Total_Checks,Passed,Failed
+Primary Key,8,8,0
+Foreign Key,6,6,0
+Date Validation,4,2,2
+Numeric Validation,8,8,0
+Categorical Validation,3,3,0

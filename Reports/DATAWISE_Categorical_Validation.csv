@@ -1,0 +1,4 @@
+Dataset,Column,Invalid_Values,Unexpected_Unique_Values,Validation_Status
+orders,order_status,0,[],PASS
+order_payments,payment_type,0,[],PASS
+customers,customer_state,0,[],PASS

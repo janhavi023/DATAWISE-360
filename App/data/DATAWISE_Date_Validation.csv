@@ -1,0 +1,5 @@
+Date_Check,Records_Checked,Invalid_Date_Records,Validation_Status
+Purchase vs Approval,99281,0,PASS
+Approval vs Carrier Handover,97644,1359,FAIL
+Carrier Handover vs Customer Delivery,96475,23,FAIL
+Purchase vs Estimated Delivery,99441,0,PASS

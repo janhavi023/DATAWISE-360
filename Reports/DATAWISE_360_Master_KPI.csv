@@ -1,0 +1,13 @@
+Category,Metric,Value
+Sales,Total Product Revenue,13221498.11
+Sales,Total Delivered Orders,96478.0
+Customers,Total Unique Customers,96096.0
+Customers,Average Customer Spending,166.5924920912421
+Products,Total Unique Products,32951.0
+Sellers,Total Active Sellers,2970.0
+Payments,Total Payment Amount,16008872.120000001
+Delivery,Late Delivery Rate (%),7.99144811266904
+Satisfaction,Average Review Rating,4.08642062404257
+Data Trust,Average Data Quality Score,98.64923488130216
+Data Trust,Total Datasets Audited,9.0
+Data Trust,Total Validation Failures,2.0
