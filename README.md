@@ -204,3 +204,20 @@ Project Repository: [DATAWISE-360](https://github.com/janhavi023/DATAWISE-360)
 ⭐ If you find this project interesting, feel free to explore the repository and share your feedback.
 
 **Built with Python, Pandas, Plotly & Streamlit.**
+
+
+## Power BI Dashboard
+
+- Built a 4-page interactive Power BI dashboard.
+- Analyzed Sales, Customers, Products, Sellers, Payments and Delivery.
+- Created interactive charts, KPI cards and business reports.
+- Used DAX for business performance analysis.
+
+**Tool:** Power BI Desktop
+
+**Dashboard File:** Power BI/DATAWISE_360_Business_Intelligence_Dashboard.pbix
+
+
+
+
+
